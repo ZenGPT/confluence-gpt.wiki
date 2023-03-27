@@ -10,13 +10,6 @@ We collect several different types of information for various purposes to provid
 
 ### Types of Data Collected
 
-#### Personal Data
-
-Only when choose to login to our Service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you ("Personal Data"). Personally identifiable information may include, but is not limited to:
-
--   Email address
--   Cookies
-
 #### Usage Data
 
 We may also collect anonymous information (non identifiable) how the Service is accessed and used ("Usage Data"). This Usage Data may include information such as your computer's Internet Protocol address (e.g. IP address), browser type, browser version, the pages of our Service that you visit, the time and date of your visit, the time spent on those pages, unique device identifiers and other diagnostic data.
@@ -49,23 +42,13 @@ GPTDock uses the collected data for various purposes:
 
 ## Transfer Of Data
 
-Your information, including Personal Data, may be transferred to — and maintained on — computers located outside of your state, province, country or other governmental jurisdiction where the data protection laws may differ than those from your jurisdiction.
+Your information, may be transferred to — and maintained on — computers located outside of your state, province, country or other governmental jurisdiction where the data protection laws may differ than those from your jurisdiction.
 
 Your consent to this Privacy Policy followed by your submission of such information represents your agreement to that transfer.
 
 GPTDock will take all steps reasonably necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your Personal Data will take place to an organization or a country unless there are adequate controls in place including the security of your data and other personal information.
 
 ## Disclosure Of Data
-
-### Legal Requirements
-
-GPTDock may disclose your Personal Data in the good faith belief that such action is necessary to:
-
--   To comply with a legal obligation
--   To protect and defend the rights or property of GPTDock
--   To prevent or investigate possible wrongdoing in connection with the Service
--   To protect the personal safety of users of the Service or the public
--   To protect against legal liability
 
 ## Security Of Data
 
@@ -96,12 +79,6 @@ Our Service may contain links to other sites that are not operated by us. If you
 
 We have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.
 
-## Children's Privacy
-
-Our Service does not address anyone under the age of 13 ("Children").
-
-We do not knowingly collect personally identifiable information from anyone under the age of 13. If you are a parent or guardian and you are aware that your Children has provided us with Personal Data, please contact us. If we become aware that we have collected Personal Data from children without verification of parental consent, we take steps to remove that information from our servers.
-
 ## Changes To This Privacy Policy
 
 We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
@@ -114,4 +91,4 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 
 If you have any questions about this Privacy Policy, please contact us:
 
--   By email: eagle.xiao@gmail.com
+-   By email: support@zenuml.com
