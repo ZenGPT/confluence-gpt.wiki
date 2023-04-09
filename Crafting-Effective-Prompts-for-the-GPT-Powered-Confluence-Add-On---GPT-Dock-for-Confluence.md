@@ -7,7 +7,7 @@ This guide is designed to help end users effectively utilize the GPT-powered Con
 To generate a job description using the GPT-powered add-on, you need to provide a clear and concise prompt that outlines the essential information about the job. Here is an example:
 
 ```
-sqlCopy codeCreate a job description for a Full Stack Developer with the following requirements:
+Create a job description for a Full Stack Developer with the following requirements:
 - 3+ years of experience in web development
 - Proficiency in HTML, CSS, JavaScript, and Python
 - Familiarity with front-end frameworks such as React or Angular
@@ -23,7 +23,7 @@ Make sure to provide the job title, required experience, desired skills, and any
 To create an OpenAPI schema using the add-on, provide a clear prompt that outlines the desired API endpoints, methods, and data models. Here is an example:
 
 ```
-sqlCopy codeDesign an OpenAPI schema for a simple task management API with the following endpoints:
+Design an OpenAPI schema for a simple task management API with the following endpoints:
 - GET /tasks: Retrieve a list of tasks
 - POST /tasks: Create a new task
 - GET /tasks/{id}: Retrieve a specific task by ID
@@ -44,7 +44,7 @@ Provide clear instructions on the API's functionality, required endpoints, and d
 To compare Azure and GCP functions using the GPT-powered add-on, provide a prompt that specifies the key aspects you want to compare. Here's an example:
 
 ```
-diffCopy codeCompare Azure Functions and Google Cloud Functions in terms of the following aspects:
+Compare Azure Functions and Google Cloud Functions in terms of the following aspects:
 - Pricing
 - Performance
 - Scalability
